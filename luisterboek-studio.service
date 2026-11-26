@@ -1,0 +1,14 @@
+[Unit]
+Description=Luisterboek Studio
+After=network-online.target ollama.service
+
+[Service]
+# Pas gebruiker en paden aan
+User=GEBRUIKER
+WorkingDirectory=/home/GEBRUIKER
+Environment=GRADIO_TEMP_DIR=/home/GEBRUIKER/.gradio-tmp
+ExecStart=/home/GEBRUIKER/miniconda3/envs/chatterbox/bin/python /home/GEBRUIKER/luisterboek-studio.py
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

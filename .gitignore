@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.backup*
+# geen boeken, audio of stemmen
+*.epub
+*.m4b
+*.m4a
+*.mp3
+*.wav
+*.json
+stemmen/
+log*.txt

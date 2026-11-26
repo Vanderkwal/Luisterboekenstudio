@@ -1,0 +1,5 @@
+gradio>=4.40
+ebooklib
+beautifulsoup4
+lxml
+# Chatterbox Multilingual: pip install git+https://github.com/resemble-ai/chatterbox.git
